@@ -441,3 +441,15 @@ img{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit
 .nf{min-height:60vh}
 a:focus-visible,button:focus-visible{outline:2px solid var(--clay);outline-offset:3px}
 @media print{.to-top{display:none!important}}
+
+/* muwï slogan and values */
+.manifesto{background:#34504b;color:#f1eee8;text-align:center;margin:80px 0 20px;padding:clamp(64px,9vw,130px) var(--pad)}
+.m-label{font:300 12px var(--mono);letter-spacing:.2em;text-transform:uppercase;opacity:.75}
+.m-joy{font:italic 300 clamp(46px,10vw,150px)/1.05 var(--serif);margin:26px 0 10px}
+.m-sub{font-family:var(--myeongjo);font-size:clamp(15px,1.8vw,22px);letter-spacing:.08em}
+.m-values{list-style:none;padding:0;margin:clamp(44px,6vw,80px) auto;max-width:1200px;border-top:1px solid rgba(241,238,232,.35)}
+.m-values li{border-bottom:1px solid rgba(241,238,232,.35);padding:clamp(18px,2.4vw,34px) 0}
+.m-values strong{display:block;font:400 clamp(26px,7.2vw,108px)/1.1 var(--serif);text-transform:uppercase;letter-spacing:.04em}
+.m-values span{display:block;font-family:var(--myeongjo);font-size:clamp(14px,1.5vw,19px);margin-top:6px;color:#c9d8d3}
+.m-note{max-width:620px;margin:0 auto;font-size:15px;line-height:1.9;opacity:.9}
+.p-project .manifesto{margin:20px 0 10px}
