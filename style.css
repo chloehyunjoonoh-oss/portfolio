@@ -453,3 +453,36 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--clay);outline-offse
 .m-values span{display:block;font-family:var(--myeongjo);font-size:clamp(14px,1.5vw,19px);margin-top:6px;color:#c9d8d3}
 .m-note{max-width:620px;margin:0 auto;font-size:15px;line-height:1.9;opacity:.9}
 .p-project .manifesto{margin:20px 0 10px}
+
+/* traces essay */
+.tr-essay{padding:40px var(--pad) 60px;max-width:1080px;margin:0 auto}
+.tr-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:70px}
+.tr-card{border:1px solid #2b2628;background:#fbfaf6;padding:20px;font-family:'Courier Prime',monospace;font-size:14px}
+.tr-card b{display:block;font-size:11px;letter-spacing:.2em;color:#a3312c;border-bottom:1px solid #a3312c;padding-bottom:8px;margin-bottom:12px}
+.tr-card i{display:block;font-style:normal;font-family:'Gowun Batang',serif;font-size:17px;color:#a3312c;margin-top:16px}
+.tr-note{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);column-gap:48px;border-top:1px solid #cfc8bf;padding:38px 0}
+.tr-note>*{grid-column:2;min-width:0}
+.tr-note .tr-k,.tr-note h2,.tr-note .tr-pull{grid-column:1}
+.tr-note .tr-k{grid-row:1;font-family:'Courier Prime',monospace;font-size:11px;letter-spacing:.2em;color:#a3312c}
+.tr-note h2{grid-row:2;font-family:'Gowun Batang',serif;font-weight:400;font-size:clamp(21px,2.2vw,29px);line-height:1.5;margin:8px 0}
+.tr-note .tr-pull{grid-row:3;font-family:'Gowun Batang',serif;color:#a3312c;font-size:15px;line-height:1.9}
+.tr-note>p:nth-of-type(3){grid-row:1/4;font-family:'Gowun Batang',serif;font-size:15px;line-height:2.1}
+.tr-note .tr-ref{grid-row:4;font-size:11px;opacity:.65;margin-top:14px}
+.tr-close{font-family:'Gowun Batang',serif;font-size:clamp(18px,2vw,24px);line-height:2;text-align:center;border-top:1px solid #2b2628;padding-top:44px;margin-top:20px}
+@media (max-width:760px){.tr-cards{grid-template-columns:1fr}.tr-note{display:block}.tr-note>*{margin-bottom:12px}}
+
+/* teaching areas */
+.teach{padding:90px var(--pad) 40px}
+.teach h2{font-family:var(--myeongjo);font-weight:400;font-size:clamp(23px,2.8vw,40px);line-height:1.5;margin:10px 0 36px}
+.teach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.teach-card{display:flex;flex-direction:column;gap:14px;border:1px solid var(--ink);padding:28px;color:inherit;text-decoration:none}
+.teach-card:hover{background:var(--ink);color:#f1eee8}
+.teach-card>span{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.2em}
+.teach-card h3{font-family:var(--myeongjo);font-weight:400;font-size:28px}
+.teach-card p{font-size:14px;line-height:1.9;flex:1}
+.teach-card b{font-weight:400;font-size:13px}
+@media (max-width:760px){.teach-grid{grid-template-columns:1fr}}
+.teach a.teach-card{font-family:'IBM Plex Sans KR',sans-serif;letter-spacing:0;text-transform:none}
+.teach a.teach-card h3{font-family:var(--myeongjo);font-size:30px;line-height:1.4;letter-spacing:0}
+.teach a.teach-card p{font-family:'IBM Plex Sans KR',sans-serif;font-size:14.5px;letter-spacing:0;color:inherit;opacity:.88}
+.teach a.teach-card b{font-size:14px;letter-spacing:0}
